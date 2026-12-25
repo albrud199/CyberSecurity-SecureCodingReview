@@ -1,0 +1,29 @@
+npm notice run juice-shop@20.4.0-SNAPSHOT lint
+npm notice run eslint *.ts data lib models routes test/**/*.ts views && npm run lint:config && cd frontend && npm run lint && npm run lint:scss && cd ..
+npm notice run juice-shop@20.4.0-SNAPSHOT lint:config
+npm notice run tsx lib/scripts/lintConfig.ts
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/7ms.yml passed (SUCCESS)
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/addo.yml passed (SUCCESS)
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/bodgeit.yml passed (SUCCESS)
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/ctf.yml passed (SUCCESS)
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/default.yml passed (SUCCESS)
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/defcon33.yml passed (SUCCESS)
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/fbctf.yml passed (SUCCESS)
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/juicebox.yml passed (SUCCESS)
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/mozilla.yml passed (SUCCESS)
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/oss.yml passed (SUCCESS)
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/quiet.yml passed (SUCCESS)
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/test.yml passed (SUCCESS)
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/tutorial.yml passed (SUCCESS)
+Config schema validation of /home/kali/OIBSIP/CyberSecurity-Task3-SecureCodingReview/target/config/unsafe.yml passed (SUCCESS)
+npm notice run frontend@20.4.0-SNAPSHOT lint
+npm notice run ng lint
+
+Linting "frontend"...
+
+All files pass linting.
+
+npm notice run frontend@20.4.0-SNAPSHOT lint:scss
+npm notice run npx stylelint "**/*.scss"
+npm notice run frontend@20.4.0-SNAPSHOT npx
+npm notice run 'stylelint' **/*.scss
